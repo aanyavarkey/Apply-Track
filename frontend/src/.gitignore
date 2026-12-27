@@ -1,0 +1,20 @@
+# React
+node_modules/
+frontend/dist/
+
+# Java / Spring Boot
+backend/target/
+*.class
+
+# Secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
